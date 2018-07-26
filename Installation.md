@@ -14,7 +14,7 @@ Download and install new module with Drupal Administrator->Extend -> Install New
 
 Using this URL.
 
-> https://github.com/itgroupsystems/car/releases/download/v1.0.1/car-1.0.1.zip
+> https://github.com/itgroupsystems/car/releases/download/v1.0.2/car-1.0.2.zip
 
 ### Step 2
 
