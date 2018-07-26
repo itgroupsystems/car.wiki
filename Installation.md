@@ -22,11 +22,9 @@ Install module in drupal Administrator
 
 Administrator -> Extend -> Select Irontec Car and Install 
 
-![Captura_de_pantalla_2018-07-25_a_las_10.47.53_p.m.](/uploads/e70fa081d9c79be4be93478a5f4f91fc/Captura_de_pantalla_2018-07-25_a_las_10.47.53_p.m..png)
+![](https://serving.photos.photobox.com/65331563d6c465841df940026093ee4490f162aa54d05fd7b8ed3376713ec37c045be447.jpg)
 
 Enjoy Car Module!!!!
-
-
 
 ## **GraphQL**
 
@@ -47,14 +45,13 @@ Using this URL.
 
 Install with Drupal Administrator -> Extend -> Select 2 Items GraphQL and Install 
 
-![Captura_de_pantalla_2018-07-26_a_las_12.48.53_a.m.](/uploads/d16225f1568685806efb3074cb70ab99/Captura_de_pantalla_2018-07-26_a_las_12.48.53_a.m..png)
+![](https://serving.photos.photobox.com/168551878f6084a42190f98f5cdd58d0f0282e64b5cbddc6ad4e002e57363e8c52af2296.jpg)
 
 ### Step 4 
 
 Give permissions to graphql in drupal anonymous user
 
-![2018-07-26_00.56.18](/uploads/6308db51711f23cdf78e3f320c0d82c7/2018-07-26_00.56.18.jpg)
-
+![](https://serving.photos.photobox.com/3783450829291437a2a41b4ec20d02390eb65d4bf26cd2addbfb9192e60609816a6a728c.jpg)
 
 
 
@@ -63,17 +60,6 @@ Give permissions to graphql in drupal anonymous user
 You can install this client frontend in this page
 
 > https://github.com/itgroupsystems/carsclienteangular
-
-### **Install Translations Car Module**
-
-You can install in Administrator -> Configurations -> Translate interface UI
-
-![Captura_de_pantalla_2018-07-26_a_las_1.14.56_p.m.__2_](/uploads/9698af0bffca50d2efb37f3e1f2490c9/Captura_de_pantalla_2018-07-26_a_las_1.14.56_p.m.__2_.png)
-
-Select file car-8.x.es.po and import
-
-![Captura_de_pantalla_2018-07-26_a_las_1.10.06_p.m.__2_](/uploads/508ba38f1fb40fa059147727bdd4e0d5/Captura_de_pantalla_2018-07-26_a_las_1.10.06_p.m.__2_.png)
-
 
 Get Ready!!!!!
 
